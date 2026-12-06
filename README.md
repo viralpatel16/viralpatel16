@@ -61,25 +61,150 @@ My goal is to grow into a data professional who can transform raw data into usef
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
 
+
 ## 🚀 Featured Projects
 
-### ⚡ EnerSense – IoT Energy Monitoring System
-An IoT-based energy monitoring project designed to track electricity consumption and provide useful energy insights through a web dashboard.
+### ⚡ 1. EnerSense – IoT Energy Monitoring System
+An IoT-based energy monitoring system designed to track electricity consumption, monitor electrical parameters, and provide useful energy insights through a web dashboard.
 
-**Technologies:** ESP32, Sensors, MERN Stack, MongoDB
+**Key Highlights:**
+- Real-time voltage, current, and power monitoring.
+- Energy consumption tracking and analytics.
+- IoT hardware integration with a web-based dashboard.
 
-### 🎬 Movie Data Analysis
-A data analytics project focused on exploring movie datasets and presenting insights through data analysis and visualization.
+**Technologies:** ESP32, SCT-013 Current Sensor, ZMPT101B Voltage Sensor, React, Node.js, Express.js, MongoDB.
 
-**Technologies:** Python, SQL, Power BI
+*Repository: Private*
 
-### ✈️ PlanYourTrip – Travel Planning Application
-A web application developed to help users plan and organize their travel experiences.
+---
 
-**Technologies:** MongoDB, Express.js, React.js, Node.js
+### 🎬 2. Movie Data Analysis
+A data analytics project focused on exploring movie datasets, performing data analysis, and presenting meaningful insights through interactive visualizations.
 
-### 🧠 Python Quiz Game
-A Python-based quiz application developed as part of the Upskill Campus internship project.
+**Key Highlights:**
+- Data exploration and analysis.
+- Working with movie datasets.
+- Creating visual reports and dashboards.
 
-**Technologies:** Python
+**Technologies:** Python, SQL, Power BI.
+
+*Repository: Private*
+
+---
+
+### ✈️ 3. PlanYourTrip – Travel Planning Application
+A MERN stack web application designed to help users plan and organize their travel experiences through a web-based platform.
+
+**Technologies:** MongoDB, Express.js, React.js, Node.js.
+
+*Repository: Private*
+
+---
+
+### 📚 4. [StudyMate AI](https://github.com/viralpatel16/StudyMate-AI)
+An AI-powered study companion that transforms uploaded PDF and TXT materials into exam-ready notes, interactive quizzes, and flashcards.
+
+**Key Highlights:**
+- Upload and manage study materials.
+- Generate AI-powered study notes.
+- Create interactive quizzes and flashcards.
+- Save generated study content.
+
+**Technologies:** React, Vite, JavaScript, Python, FastAPI, SQLite, Groq API.
+
+🌐 [Live Application](https://studymate-ai-4uu1.onrender.com/)
+
+---
+
+### 🧠 5. [Python Quiz Game](https://github.com/viralpatel16/Upskillcampus)
+An interactive Python quiz application developed as part of the Upskill Campus Summer Internship 2026.
+
+**Key Highlights:**
+- Multiple-choice questions with random order.
+- Easy, Medium, and Hard difficulty levels.
+- Score tracking and performance analysis.
+- High-score system and leaderboard.
+
+**Technologies:** Python, JSON, Colorama, File Handling.
+
+
+## 💼 Internship Experience
+
+### 📊 Data Analyst Intern — Mamo Technolabs
+**Ongoing**
+
+- Working on practical data analytics assignments.
+- Building hands-on experience with Python and Pandas.
+- Performing data processing and analysis using Google Colab.
+- Developing practical skills through assigned internship tasks.
+
+### 🐍 Python Intern — Upskill Campus
+**May 2026 – June 2026 | 4-Week Internship**
+
+- Completed a four-week Python internship program.
+- Developed an interactive Python Quiz Game.
+- Practiced Python programming, JSON, and file handling.
+- Achieved a score of **20/20** in the internship assessment.
+
+**Project:** [Python Quiz Game](https://github.com/viralpatel16/Upskillcampus)
+
+
+## 🎓 Education
+
+### B.Tech in Information Technology
+**Parul University, Vadodara, Gujarat**
+2023 – 2027
+
+- Currently pursuing a Bachelor of Technology in Information Technology.
+- Expected Graduation: 2027.
+
+
+## 🏆 Certifications & Achievements
+
+### 📊 Data Analytics & Generative AI
+- **Chat with Your Data: Generative AI-Powered SQL Data Analysis** — Coursera, Vanderbilt University
+- **Data Analytics Job Simulation** — Deloitte, Forage
+- **GenAI Powered Data Analytics Job Simulation** — Tata, Forage
+
+### 🤖 Artificial Intelligence & Machine Learning
+- **Machine Learning Using Python** — Infosys Springboard
+- **Blockchain for Enterprises** — Infosys Springboard
+
+### 💻 Programming & Technical Certifications
+- **Computer Networks and Internet Protocol** — NPTEL, IIT Kharagpur
+- **C Programming** — Bright Computer Education
+- **Core Python** — Bright Computer Education
+- **C++ Programming** — Bright Computer Education
+
+### 💼 Internship & Achievements
+- **Python Internship Certificate** — Upskill Campus / AICTE
+- Scored **20/20** in the Upskill Campus internship assessment.
+- Completed the Infosys Springboard Machine Learning Using Python assessment with **10/10 (100%)**.
+
+
+## 📈 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=viralpatel16&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=viralpatel16&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=viralpatel16&theme=tokyonight&hide_border=true" />
+</p>
+
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://viral-portfolio-lyart.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  </a>
+  <a href="https://github.com/viralpatel16" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
