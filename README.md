@@ -1,71 +1,85 @@
-# 👋 Hi, I'm Viral Patel  
 
-![](https://svg-banners.vercel.app/api?type=glitch&text1=Data%20Analysis%20%26%20Algorithms&text2=Lab%20Manual)
+<h1 align="center">Hi 👋, I'm Viral Patel</h1>
+
+<h3 align="center">
+  Aspiring Data Analyst & Data Scientist | B.Tech Information Technology Student
+</h3>
+
+<p align="center">
+  Exploring data, building projects, and turning information into meaningful insights.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Data%20Analytics%20%26%20Data%20Science-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Graduation-2027-0F766E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Location-India-374151?style=for-the-badge" />
+</p>
 
 
+## 👨‍💻 About Me
+
+I'm a **B.Tech Information Technology student at Parul University**, graduating in 2027, with a strong interest in **Data Analytics and Data Science**.
+
+- 📊 Interested in exploring data and discovering meaningful insights.
+- 🐍 Working with Python, SQL, Excel, and Power BI.
+- 📈 Learning data analysis, visualization, statistics, and machine learning.
+- 🔍 Enjoy building practical projects and solving real-world problems using data.
+- 🚀 Continuously improving my technical and analytical skills.
+- 🤝 Open to collaborating on data analytics, visualization, and data-driven projects.
+
+My goal is to grow into a data professional who can transform raw data into useful insights and informed decisions.
 
 
-## 🌟 About Me  
-- 📊 Passionate about **Data Analytics & Business Intelligence**  
-- 🔭 Exploring insights using **SQL, Python, Excel, and BI Tools**  
-- 🌱 Currently learning **Power BI, Tableau & Advanced SQL**  
-- 🤝 Open to collaborate on **Analytics, Visualization & Data-Driven Projects**  
-- 💬 Ask me about **Data Cleaning, EDA, Dashboards, and Reporting**  
-- ⚡ Fun fact: I enjoy turning raw data into meaningful stories!  
+## 🛠️ Technical Skills
 
----
+### 💻 Programming Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
-## 🌐 Connect with Me  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](www.linkedin.com/in/viral-patel-1032512bb) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:viral.k0907@gmail.com) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)]()  
+### 📊 Data Analytics & Business Intelligence
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
 
----
+### 🐍 Python Libraries
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
 
-## 🛠 Tech Stack (Data Analytics)  
+### 🤖 Data Science & Machine Learning
+- Statistics
+- Machine Learning
 
-- **Languages & Tools:**  
-  ![SQL](https://img.shields.io/badge/SQL-%2300f.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=plotly&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-2E8B57?style=for-the-badge&logoColor=white)  
+### ⚙️ Tools & Platforms
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
----
 
-## 📊 GitHub Stats    
-![](https://nirzak-streak-stats.vercel.app/?user=viralpatel16&theme=radical&hide_border=false)    
+## 🚀 Featured Projects
 
----
+### ⚡ EnerSense – IoT Energy Monitoring System
+An IoT-based energy monitoring project designed to track electricity consumption and provide useful energy insights through a web dashboard.
 
-## 🏆 Achievements  
-![](https://github-profile-trophy.vercel.app/?username=viralpatel16&theme=onedark&no-frame=false&no-bg=true&margin-w=4)  
+**Technologies:** ESP32, Sensors, MERN Stack, MongoDB
 
----
+### 🎬 Movie Data Analysis
+A data analytics project focused on exploring movie datasets and presenting insights through data analysis and visualization.
 
-## 📈 My Analytics Journey  
+**Technologies:** Python, SQL, Power BI
 
-<details>  
-  <summary><b>📊 Projects I'm Working On</b></summary>  
-  - **Sales Dashboard** with Power BI & SQL  
-  - **Customer Segmentation** using Python (Pandas, Seaborn, Matplotlib)  
-  - **Excel Interactive Reports** for business insights  
-</details>  
+### ✈️ PlanYourTrip – Travel Planning Application
+A web application developed to help users plan and organize their travel experiences.
 
-<details>  
-  <summary><b>⚙️ Tools I Use Daily</b></summary>  
-   - **SQL**: PostgreSQL, MySQL  
-   - **Python**: Pandas, NumPy, Seaborn, Matplotlib  
-   - **BI Tools**: Power BI, Tableau  
-   - **Excel**: Pivot Tables, Power Query, Macros  
-</details>  
+**Technologies:** MongoDB, Express.js, React.js, Node.js
 
-<details>  
-  <summary><b>📖 Current Learning Path</b></summary>  
-  - Advanced SQL (CTEs, Window Functions, Joins Optimization)  
-  - Data Visualization Best Practices  
-  - Building End-to-End Analytics Dashboards  
-</details>  
+### 🧠 Python Quiz Game
+A Python-based quiz application developed as part of the Upskill Campus internship project.
 
----
+**Technologies:** Python
 
-## ✍️ Random Data Quote  
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&quote=Without%20data,%20you%27re%20just%20another%20person%20with%20an%20opinion.%20-%20W.%20Edwards%20Deming)  
-
----
-
-[![](https://visitcount.itsvg.in/api?id=viralpatel16&icon=0&color=0)](https://visitcount.itsvg.in)  
