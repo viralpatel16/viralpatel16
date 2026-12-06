@@ -182,16 +182,33 @@ An interactive Python quiz application developed as part of the Upskill Campus S
 - Completed the Infosys Springboard Machine Learning Using Python assessment with **10/10 (100%)**.
 
 
-## 📈 GitHub Statistics
+
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=viralpatel16&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=viralpatel16&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=viralpatel16&theme=tokyonight"
+    width="95%"
+  />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=viralpatel16&theme=tokyonight&hide_border=true" />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=viralpatel16&theme=tokyonight"
+    height="165"
+  />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=viralpatel16&theme=tokyonight"
+    height="165"
+  />
 </p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=viralpatel16&theme=tokyonight&hide_border=true"
+  />
+</p>
+
 
 
 ## 🤝 Connect With Me
